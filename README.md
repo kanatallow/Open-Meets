@@ -14,11 +14,11 @@
 
 Open Meets 是面向 Android 手机和平板的 Tamagotchi Meets / On 模拟器。导入自己的 ROM，在手机上继续养育、保存进度、切换版本，也可以通过 WebMeets 接收礼物。
 
-**免费使用 · Android 8.0+ · ARM64 · 正式版 0.3.0**
+**Dayton 18 内核 · 免费使用 · Android 8.0+ · ARM64 / ARM32 · 正式版 1.0.1**
 
 **支持简体中文和英文界面。English UI is supported.** Choose **English** on the welcome screen or under **⋯ → 语言 / Language**. Menus, help and notifications are available in English; game text follows your ROM.
 
-本版修复游戏内相机无法使用的问题，为智能手表和折叠屏外屏新增小屏模式，并支持一键截屏，记录宝宝的精彩瞬间。保留完整的 64 位 Mixing Meets 客户端。
+1.0.1 修复相机第二次进入后卡住的问题，并改进拓麻书架的成年与进化提示。保留三种外观、小屏与圆屏适配、点阵屏幕、截图、后台养育及完整 Mixing Meets，提供 ARM64 和 ARM32 安装包。
 
 **强烈建议华为鸿蒙用户关闭后台驻留，采用普通模式，确保关闭程序后养育时间仍与现实时间同步，宠物正常成长。**
 
@@ -26,11 +26,13 @@ Open Meets 是面向 Android 手机和平板的 Tamagotchi Meets / On 模拟器�
 
 ## 下载与安装
 
-当前正式版：**Open Meets 0.3.0**。
+当前正式版：**Open Meets 1.0.1**。
 
-**[下载 Open-Meets-0.3.0-arm64.apk · 86.6 MiB](https://github.com/kanatallow/Open-Meets/releases/download/v0.3.0/Open-Meets-0.3.0-arm64.apk)**
+**[下载 Open-Meets-1.0.1-arm64.apk · 89.4 MiB](https://github.com/kanatallow/Open-Meets/releases/download/v1.0.1/Open-Meets-1.0.1-arm64.apk)**
 
-包含日常养育、后台提醒、存档管理、WebMeets 收礼与内置 Mixing Meets 客户端。
+**[32 位设备下载 ARM32 APK · 88.8 MiB](https://github.com/kanatallow/Open-Meets/releases/download/v1.0.1/Open-Meets-1.0.1-arm32.apk)** · **[SHA-256 校验文件](https://github.com/kanatallow/Open-Meets/releases/download/v1.0.1/SHA256SUMS.txt)**
+
+包含日常养育、后台提醒、存档管理、WebMeets 收礼与内置 Mixing Meets 客户端。拓麻书架支持手动加载素材 ZIP，发送物品、调整余额、组合婚姻角色及导入自制资源。
 
 1. 下载 APK，传到 Android 设备并安装。仅在安装时按系统提示允许所用浏览器或文件管理器安装应用。
 2. 打开 **Open Meets**，导入自己的 ROM 或未加密 ZIP。ZIP 中的受支持 `.bin` 文件会自动识别，可一次导入多个版本。
@@ -106,13 +108,13 @@ WebMeets 收礼和 Mixing Meets 往返已完成 Android 模拟器链路验证；
 
 ## 版本显示
 
-发行版本与 Android 应用信息均为 **0.3.0**，内部版本号为 **21**。可直接覆盖此前 build 20 的正式版。
+发行版本 **1.0.1**，内部版本号 **10018**。Android 应用信息保留 **1.4.3**，用于内置 Mixing Meets 的服务器版本校验。从 1.0.0 或 0.3.0 直接覆盖安装，保留 ROM、存档与设置；不要先卸载。
 
 ## 反馈与致谢
 
 遇到问题请[提交 Issue](https://github.com/kanatallow/Open-Meets/issues)，附上设备型号、Android 版本、版本和复现步骤。请勿附带 ROM、个人存档或账号凭据。
 
-模拟器基于 [oreo-fox/tg18-emu](https://github.com/oreo-fox/tg18-emu)，感谢上游作者、WebMeets 和 Mixing Meets 社区。上游 MIT 许可及其他组件许可保留在应用中。
+Open Meets 使用 **Dayton 18** 内核。感谢 WebMeets、Mixing Meets 社区以及参与反馈的玩家。组件许可与相关声明可在应用内查看。
 
 Open Meets 免费提供，仅供非商业使用，禁止倒卖、收费分发、付费激活、广告变现及商业捆绑。许可全文见应用内许可页面。本项目与 Bandai 无隶属或认可关系；Tamagotchi 为其相关权利人的商标。
 
@@ -122,7 +124,7 @@ Open Meets 免费提供，仅供非商业使用，禁止倒卖、收费分发、
 
 ## English
 
-**Open Meets** brings Tamagotchi Meets / On to Android phones and tablets. Import your own ROM, care for your pet, keep separate progress for each version, receive gifts through WebMeets, and use the built-in ARM64 Mixing Meets client.
+**Open Meets** brings Tamagotchi Meets / On to Android phones and tablets. Import your own ROM, care for your pet, keep separate progress for each version, receive gifts through WebMeets, and use the built-in Mixing Meets client.
 
 **English UI is fully supported:** menus, settings, help and notifications are available in English. Select **English** on the welcome screen or under **Settings → Language**. Game text depends on your ROM; English ON ROMs are supported.
 
@@ -130,11 +132,13 @@ This repository hosts downloads, release notes and user documentation. Applicati
 
 ### Download
 
-**Android 8.0 or later · ARM64 · Stable release 0.3.0**
+**Dayton 18 core · Android 8.0 or later · ARM64 / ARM32 · Stable release 1.0.1**
 
-**[Download Open-Meets-0.3.0-arm64.apk — 86.6 MiB](https://github.com/kanatallow/Open-Meets/releases/download/v0.3.0/Open-Meets-0.3.0-arm64.apk)**
+**[Download Open-Meets-1.0.1-arm64.apk — 89.4 MiB](https://github.com/kanatallow/Open-Meets/releases/download/v1.0.1/Open-Meets-1.0.1-arm64.apk)**
 
-Includes the emulator, background care, notifications, save management, WebMeets BLE reception and the embedded ARM64 Mixing Meets client.
+**[Download ARM32 APK for 32-bit devices — 88.8 MiB](https://github.com/kanatallow/Open-Meets/releases/download/v1.0.1/Open-Meets-1.0.1-arm32.apk)** · **[SHA-256 checksums](https://github.com/kanatallow/Open-Meets/releases/download/v1.0.1/SHA256SUMS.txt)**
+
+Powered by the **Dayton 18** core. Includes background care, notifications, save management, WebMeets BLE reception and the embedded Mixing Meets client. Tama Shelf loads a material ZIP for gifts, balance editing, spouse composition and custom artwork import. Version 1.0.1 fixes repeat camera sessions and clarifies maturity and pending evolution in Tama Shelf.
 
 Install the APK, open **Open Meets**, and import your own ROM or an unencrypted ZIP. Choose **English** on the welcome screen or under **⋯ → 语言 / Language**.
 
@@ -183,12 +187,12 @@ Supported ROMs: **ON** Fairy, Magic and Wonder Garden (English); **MEETS** Fairy
 
 ### Version shown by Android
 
-The release and Android app version are both **0.3.0**, with internal version code **21**. Install directly over the previous build 20 release.
+Release version: **1.0.1**, internal version code **10018**. Android app information retains **1.4.3** for the embedded Mixing Meets server version check. Install over 1.0.0 or 0.3.0 without uninstalling to keep ROMs, saves and settings.
 
 ### Feedback and credits
 
 [Report an issue](https://github.com/kanatallow/Open-Meets/issues) with your device, Android version, edition and reproduction steps. Do not attach ROMs, personal saves or account credentials.
 
-Based on [tg18-emu by oreo-fox](https://github.com/oreo-fox/tg18-emu), with thanks to the WebMeets and Mixing Meets communities. Upstream and third-party license notices are included in the app.
+Open Meets runs on the **Dayton 18** core. Thanks to the WebMeets and Mixing Meets communities and everyone sharing feedback. Component licenses and notices are available in the app.
 
 Free for noncommercial use. No resale, paid distribution, activation fees, advertising monetization or commercial bundling. See the in-app license page for the terms. This project is not affiliated with or endorsed by Bandai.
