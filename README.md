@@ -7,14 +7,15 @@
 <p align="center">把 Meets / On 装进口袋。<br>Take your Meets / On with you.</p>
 
 <p align="center">
-  <a href="https://github.com/kanatallow/Open-Meets/releases/latest">下载最新版 · Download</a> ·
+  <a href="https://openmeets.app/download/#android">下载最新版 · Download</a> ·
+  <a href="https://github.com/kanatallow/Open-Meets/releases/latest">GitHub Releases</a> ·
   <a href="#english">English</a> ·
   <a href="https://github.com/kanatallow/Open-Meets/issues">问题反馈 · Feedback</a>
 </p>
 
 Open Meets 是面向 Android 手机和平板的 Tamagotchi Meets / On 模拟器。导入自己的 ROM，在手机上继续养育、保存进度、切换版本，也可以通过 WebMeets 接收礼物。
 
-**Dayton 18 内核 · 免费使用 · Android 8.0+ · ARM64 / ARM32 · 正式版 1.0.1**
+**Dayton 18 内核 · 免费使用 · Android 8.0+ · ARM64 / ARM32 · 正式版 1.9.20 r1**
 
 **支持简体中文和英文界面。English UI is supported.** Choose **English** on the welcome screen or under **⋯ → 语言 / Language**. Menus, help and notifications are available in English; game text follows your ROM.
 
@@ -26,11 +27,11 @@ Open Meets 是面向 Android 手机和平板的 Tamagotchi Meets / On 模拟器�
 
 ## 下载与安装
 
-当前正式版：**Open Meets 1.0.1**。
+当前正式版为 **Open Meets 1.9.20 r1**。
 
-**[下载 Open-Meets-1.0.1-arm64.apk · 89.4 MiB](https://github.com/kanatallow/Open-Meets/releases/download/v1.0.1/Open-Meets-1.0.1-arm64.apk)**
+**[下载 Open-Meets-1.9.20-r1-arm64.apk · 246.8 MiB](https://download.openmeets.app/Open-Meets-1.9.20-r1-arm64.apk)**
 
-**[32 位设备下载 ARM32 APK · 88.8 MiB](https://github.com/kanatallow/Open-Meets/releases/download/v1.0.1/Open-Meets-1.0.1-arm32.apk)** · **[SHA-256 校验文件](https://github.com/kanatallow/Open-Meets/releases/download/v1.0.1/SHA256SUMS.txt)**
+**[32 位设备下载 ARM32 APK · 246.2 MiB](https://download.openmeets.app/Open-Meets-1.9.20-r1-arm32.apk)** · **[SHA-256 校验文件](https://github.com/kanatallow/Open-Meets/releases/download/v1.9.20-r1/SHA256SUMS.txt)**
 
 包含日常养育、后台提醒、存档管理、WebMeets 收礼与内置 Mixing Meets 客户端。拓麻书架支持手动加载素材 ZIP，发送物品、调整余额、组合婚姻角色及导入自制资源。
 
@@ -108,7 +109,7 @@ WebMeets 收礼和 Mixing Meets 往返已完成 Android 模拟器链路验证；
 
 ## 版本显示
 
-发行版本 **1.0.1**，内部版本号 **10018**。Android 应用信息保留 **1.4.3**，用于内置 Mixing Meets 的服务器版本校验。从 1.0.0 或 0.3.0 直接覆盖安装，保留 ROM、存档与设置；不要先卸载。
+发行版本 **1.9.20 r1**，内部版本号 **192001**。Android 应用信息保留 **1.4.3**，用于内置 Mixing Meets 的服务器版本校验。请直接覆盖安装，保留 ROM、存档与设置，无需先卸载。
 
 ## 反馈与致谢
 
@@ -132,11 +133,11 @@ This repository hosts downloads, release notes and user documentation. Applicati
 
 ### Download
 
-**Dayton 18 core · Android 8.0 or later · ARM64 / ARM32 · Stable release 1.0.1**
+**Dayton 18 core · Android 8.0 or later · ARM64 / ARM32 · Stable release 1.9.20 r1**
 
-**[Download Open-Meets-1.0.1-arm64.apk — 89.4 MiB](https://github.com/kanatallow/Open-Meets/releases/download/v1.0.1/Open-Meets-1.0.1-arm64.apk)**
+**[Download Open-Meets-1.9.20-r1-arm64.apk — 246.8 MiB](https://download.openmeets.app/Open-Meets-1.9.20-r1-arm64.apk)**
 
-**[Download ARM32 APK for 32-bit devices — 88.8 MiB](https://github.com/kanatallow/Open-Meets/releases/download/v1.0.1/Open-Meets-1.0.1-arm32.apk)** · **[SHA-256 checksums](https://github.com/kanatallow/Open-Meets/releases/download/v1.0.1/SHA256SUMS.txt)**
+**[Download ARM32 APK for 32-bit devices — 246.2 MiB](https://download.openmeets.app/Open-Meets-1.9.20-r1-arm32.apk)** · **[SHA-256 checksums](https://github.com/kanatallow/Open-Meets/releases/download/v1.9.20-r1/SHA256SUMS.txt)**
 
 Powered by the **Dayton 18** core. Includes background care, notifications, save management, WebMeets BLE reception and the embedded Mixing Meets client. Tama Shelf loads a material ZIP for gifts, balance editing, spouse composition and custom artwork import. Version 1.0.1 fixes repeat camera sessions and clarifies maturity and pending evolution in Tama Shelf.
 
@@ -187,7 +188,7 @@ Supported ROMs: **ON** Fairy, Magic and Wonder Garden (English); **MEETS** Fairy
 
 ### Version shown by Android
 
-Release version: **1.0.1**, internal version code **10018**. Android app information retains **1.4.3** for the embedded Mixing Meets server version check. Install over 1.0.0 or 0.3.0 without uninstalling to keep ROMs, saves and settings.
+This release is **1.9.20 r1** (build **192001**). Android app information retains **1.4.3** for the embedded Mixing Meets server version check. Install over your existing stable version without uninstalling to keep ROMs, saves and settings.
 
 ### Feedback and credits
 
