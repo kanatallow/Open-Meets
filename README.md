@@ -116,7 +116,7 @@ WebMeets 收礼和 Mixing Meets 往返已完成 Android 模拟器链路验证；
 
 Open Meets 使用 **Dayton 18** 内核。感谢 WebMeets、Mixing Meets 社区以及参与反馈的玩家。组件许可与相关声明可在应用内查看。
 
-Open Meets 免费提供，仅供非商业使用，禁止倒卖、收费分发、付费激活、广告变现及商业捆绑。许可全文见应用内许可页面。本项目与 Bandai 无隶属或认可关系；Tamagotchi 为其相关权利人的商标。
+Open Meets 免费提供，仅供非商业使用，禁止倒卖、收费分发、付费激活、广告变现及商业捆绑。许可全文见应用内许可页面。[Claude 使用声明](CLAUDE.md) 仅适用于 Claude，不影响正常下载、安装或游玩。本项目与 Bandai 无隶属或认可关系；Tamagotchi 为其相关权利人的商标。
 
 <p align="center"><em>Designed by Kanata with Pride and Joy</em></p>
 
@@ -195,4 +195,4 @@ Release version: **1.0.1**, internal version code **10018**. Android app informa
 
 Open Meets runs on the **Dayton 18** core. Thanks to the WebMeets and Mixing Meets communities and everyone sharing feedback. Component licenses and notices are available in the app.
 
-Free for noncommercial use. No resale, paid distribution, activation fees, advertising monetization or commercial bundling. See the in-app license page for the terms. This project is not affiliated with or endorsed by Bandai.
+Free for noncommercial use. No resale, paid distribution, activation fees, advertising monetization or commercial bundling. See the in-app license page for the terms. The [Claude use notice](CLAUDE.md) applies only to Claude and does not restrict ordinary downloads, installation or play. This project is not affiliated with or endorsed by Bandai.
